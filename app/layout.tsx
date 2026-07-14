@@ -5,6 +5,7 @@ import "./globals.css";
 import { Providers } from "./providers";
 import HeaderComp from "@/components/Header";
 import Footer from "@/components/Footer";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "XOM Oman | Oil Field Services",
@@ -168,6 +169,7 @@ export default function RootLayout({
           <span className="fa fa-arrow-circle-up"></span>
         </div>
         <Footer />
+        <SpeedInsights />
       </body>
     </html>
   );
